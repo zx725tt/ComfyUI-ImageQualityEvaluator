@@ -1,0 +1,13 @@
+[project]
+name = "ComfyUI-ImageQualityEvaluator"
+version = "1.2.0"
+description = "ComfyUI custom node for image quality evaluation — FID / IS / CLIP-Score / LPIPS"
+license = { file = "LICENSE" }
+dependencies = ["numpy", "Pillow", "scipy", "clip-score", "lpips"]
+
+[project.urls]
+Repository = "https://github.com/zx725tt/ComfyUI-ImageQualityEvaluator"
+
+[tool.comfy]
+PublisherId = "zx725tt"
+DisplayName = "Image Quality Evaluator"
