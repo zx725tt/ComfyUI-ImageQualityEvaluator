@@ -1,0 +1,7 @@
+scipy
+clip-score
+lpips
+torch
+torchvision
+pillow
+numpy

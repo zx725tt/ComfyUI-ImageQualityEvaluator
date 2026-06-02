@@ -1,0 +1,30 @@
+{
+  "last_node_id": 1,
+  "last_link_id": 0,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "ImageQualityEvaluator",
+      "pos": [350, 200],
+      "size": [420, 540],
+      "widgets_values": [
+        "D:/datasets/real_images",
+        "D:/datasets/gen_images",
+        "cuda",
+        32,
+        "D:/datasets/compare_images",
+        "a cat sitting on a table\na dog running in the park\nsunset over mountains\na woman holding flowers",
+        "D:/evaluation_report.txt",
+        true,
+        true,
+        true,
+        true
+      ],
+      "title": "图像质量评估器 (FID/IS/CLIP/LPIPS)"
+    }
+  ],
+  "links": [],
+  "config": {},
+  "extra": {},
+  "version": 0.4
+}
