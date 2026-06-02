@@ -1,22 +1,21 @@
-name: Publish to Comfy Registry
+name: Publish to Comfy registry
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
-    tags:
-      - 'v*'
-  workflow_dispatch:
+    paths:
+      - "pyproject.toml"
 
 jobs:
   publish-node:
+    name: Publish Custom Node to registry
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Check out code
+        uses: actions/checkout@v4
+      - name: Publish Custom Node
+        uses: Comfy-Org/publish-node-action@main
         with:
-          fetch-depth: 0
-
-      - name: Publish to Comfy Registry
-        uses: comfy-org/comfy-action@main
-        with:
-          personal_access_token: ${{ secrets.COMFY_REGISTRY_TOKEN }}
+          personal_access_token: ${{ secrets.REGISTRY_ACCESS_TOKEN }}
